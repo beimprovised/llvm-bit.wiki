@@ -20,4 +20,4 @@ Linux fornax 2.6.32-573.12.1.el6.x86_64 #1 SMP Tue Dec 15 21:19:08 UTC 2015 x86_
 
 `>cd $WORKING_PATH/llvm-ykt/projects/openmp/libomptarget/omptests/t-class`
 
-`>clang++ -v -fopenmp=libomp -fopenmp-targets=nvptx64-nvidia-cuda --cuda-path=/opt/nvidia/cuda -arch=compute_37 -O3 test.cpp`
+`>clang++ -v -fopenmp=libomp -fopenmp-targets=nvptx64-nvidia-cuda --cuda-path=/opt/nvidia/cuda -O3 test.cpp`
