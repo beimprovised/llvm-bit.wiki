@@ -12,7 +12,9 @@ Linux fornax 2.6.32-573.12.1.el6.x86_64 #1 SMP Tue Dec 15 21:19:08 UTC 2015 x86_
 
 85:00.0 3D controller: NVIDIA Corporation GK210GL [Tesla K80] (rev a1)
 
-`>source ~/dynamic-switch-llvm-ykt.sh $CUDA_PATH`
+// suppose you put dynamic-switch-llvm.sh directory in $PATH
+
+`>source dynamic-switch-llvm.sh llvm llvm-ykt`
 
 `>which clang++`
 
